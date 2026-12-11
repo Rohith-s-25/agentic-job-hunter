@@ -1,0 +1,7 @@
+[
+  {"keyword": "SQL", "match": ["sql"], "claimable": true},
+  {"keyword": "Power BI", "match": ["power bi"], "claimable": true},
+  {"keyword": "data quality", "match": ["data quality", "data-quality"], "claimable": true},
+  {"keyword": "stakeholder reporting", "match": ["stakeholder"], "claimable": true},
+  {"keyword": "Databricks", "match": ["databricks"], "claimable": false}
+]

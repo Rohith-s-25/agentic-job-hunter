@@ -1,0 +1,8 @@
+{
+  "name": "job-hunter-scripts",
+  "private": true,
+  "description": "CV builder dependency for the job-hunter skill",
+  "dependencies": {
+    "docx": "9.8.1"
+  }
+}

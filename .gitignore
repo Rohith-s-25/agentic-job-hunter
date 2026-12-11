@@ -1,0 +1,21 @@
+# Personal data: never commit
+**/references/facts.md
+**/references/profile.md
+**/references/markets-profile.md
+data/
+jds/
+output/
+*.docx
+*.pdf
+keywords.json
+jd.txt
+spec.json
+.env
+.env.*
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

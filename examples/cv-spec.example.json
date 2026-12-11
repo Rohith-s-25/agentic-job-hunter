@@ -1,0 +1,26 @@
+{
+  "name": "Alex Example",
+  "headline": "Junior Data Analyst",
+  "contact": ["Town, Country · +00 00 000 0000 · alex@example.com · Full right to work in Country",
+              "linkedin.com/in/example · github.com/example"],
+  "layout": {"bodyPt": 10, "sectionBefore": 160, "roleBefore": 90, "bulletAfter": 20},
+  "sections": [
+    {"title": "Professional Summary",
+     "text": "Data analyst graduate with an MSc in Data Science and hands-on SQL, Python and Power BI from a churn analytics project. Looking for a Junior Data Analyst role."},
+    {"title": "Work Experience", "items": [
+      {"title": "Customer Support Analyst", "org": "Example Telecom Ltd", "loc": "Town", "date": "01/2026 – Present",
+       "bullets": ["Handle 40–45 customer calls a day on broadband and TV faults, logging every case in a CRM."]},
+      {"title": "Data Analyst Intern", "org": "Example Analytics Co", "loc": "Country", "date": "01/2023 – 12/2023",
+       "bullets": ["Ran exploratory analysis in **Python (Pandas)** on 30K-record datasets to find data-quality issues.",
+                   "Wrote **SQL** queries (joins, window functions) for weekly reporting."]}
+    ]},
+    {"title": "Education", "items": [
+      {"title": "MSc Data Science", "org": "Example University", "date": "2024 – 2025"}
+    ]},
+    {"title": "Projects", "items": [
+      {"title": "Customer Churn Dashboard", "org": "Python, SQL, Power BI",
+       "bullets": ["Cleaned 7,000 customer records in pandas and built a three-page **Power BI** dashboard with DAX measures."]}
+    ]},
+    {"title": "Skills", "lines": ["**Data:** SQL, Python (Pandas, NumPy), Excel (Power Query), Power BI (DAX), Git"]}
+  ]
+}
